@@ -87,8 +87,12 @@ export default function Work() {
   return (
     <section
       id="work"
-      className="w-full pt-gap-2xl pb-gap-2xl bg-gradient-to-bl from-tungstenOrange to-[#FF5F5F] text-white"
+      className="relative w-full pt-gap-2xl pb-gap-2xl bg-gradient-to-bl from-tungstenOrange to-[#FF5F5F] text-white"
     >
+      <div
+        className="pointer-events-none absolute inset-0 z-0"
+        style={{ background: "linear-gradient(to top, rgba(20,20,30,0.9) 0%, rgba(20,20,30,0) 100%)" }}
+      />
       <div className="max-w-container mx-auto w-full px-6">
         {/* Rubrik med underline och spacing */}
         <div className="flex flex-col items-start justify-end">
@@ -111,7 +115,7 @@ export default function Work() {
               {/* TEXTBLOCK */}
               <div
                 className={`
-                  flex-1 flex flex-col justify-center
+                  flex-1 flex flex-col justify-center relative z-10
                   ${item.imageOnRight ? "md:items-end md:text-right pr-8" : "md:items-start md:text-left pl-8"}
                   py-[55px] md:py-0
                 `}
@@ -128,7 +132,7 @@ export default function Work() {
                 </p>
               </div>
               {/* IMAGEBLOCK */}
-              <div className="flex-1 flex items-center md:items-stretch">
+              <div className="flex-1 flex items-center md:items-stretch relative z-10">
                 <WorkImageParallax image={item.image} title={item.title} />
               </div>
             </div>
