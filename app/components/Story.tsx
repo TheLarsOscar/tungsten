@@ -226,11 +226,11 @@ export default function Story() {
 
   return (
     // Ändrad wrapper: från fixed till relativ, full viewport utan padding eller max-width, full bleed
-    <section id="story" className="relative w-screen h-screen overflow-hidden bg-black select-none z-20">
+    <section id="story" className="relative w-screen h-screen overflow-hidden bg-white select-none z-20 -mt-[200px]">
       {/* Nytt: Bakgrundsvideo och gradient overlay, samma som i Hero. Dessa ligger längst bak. */}
       {/* Kommentar på svenska: Bakgrundsvideo och gradient overlay inlagda överst i sektionen */}
       {/* <video src="/background/hero-video.mp4" autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover z-0" style={{ objectFit: "cover" }} /> */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/40 to-black/90 z-10" />
+      {/* <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/40 to-black/90 z-10" /> */}
       <div className="relative w-full h-full overflow-hidden">
         {/* ÄNDRAT (på svenska): 
             - Linjen under "OUR STORY" (scen 1, index 0) är nu flyttad och stylad så att den har exakt samma gradient, bredd och vänsterkolumn/padding som på "The Studio".
