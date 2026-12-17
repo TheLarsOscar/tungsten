@@ -71,7 +71,7 @@ export default function Operators() {
                       {index === 0 && (
                         <>
                           <b>Lars Oscar Lyberg</b> is a senior advisor within strategy, communication, and transformation. With a background rooted in Swedish export industry, he has led complex initiatives across automotive, infrastructure, real estate, and the public sector. His work focuses on aligning long-term strategy with real-world implementation – often navigating the space between digital transformation, stakeholder alignment, and measurable results.<br /><br />
-                          He cut his teeth global players such as Volvo, IKEA, and Tetra Pak, combining customer experience, innovation, and sustainability across industries. As part of a broader effort to explore the future of urban life, he contributed to a series of exploration cases – addressing the intersection of urban planning, infrastructure, digitalization, and community wellbeing. Lars is frequently engaged at both executive and operational levels to drive resilient, forward-looking solutions in complex environments.
+                          He cut his teeth with global players such as Volvo, IKEA, and Tetra Pak, combining customer experience, innovation, and sustainability across industries. As part of a broader effort to explore the future of urban life, he contributed to a series of exploration cases – addressing the intersection of urban planning, infrastructure, digitalization, and community wellbeing. Lars is frequently engaged at both executive and operational levels to drive resilient, forward-looking solutions in complex environments.
                         </>
                       )}
                       {index === 1 && (

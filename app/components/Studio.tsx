@@ -11,6 +11,7 @@ type StudioImageParallaxProps = {
 import Image from 'next/image';
 import { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import LazyVideo from './LazyVideo';
 
 function StudioImageParallax({ src, alt, isVideo = false }: StudioImageParallaxProps) {
   const ref = useRef(null);
@@ -27,15 +28,11 @@ function StudioImageParallax({ src, alt, isVideo = false }: StudioImageParallaxP
         style={{ y }}
         className="overflow-hidden w-full aspect-square flex items-center justify-center rounded"
       >
-        <video
+        <LazyVideo
           src={src}
           className="rounded object-cover w-full h-full"
           style={{ width: '100%', height: '100%' }}
-          autoPlay
-          loop
-          muted
-          playsInline
-          aria-label={alt}
+          ariaLabel={alt}
         />
       </motion.div>
     );
@@ -47,11 +44,11 @@ function StudioImageParallax({ src, alt, isVideo = false }: StudioImageParallaxP
         <Image
           src={src}
           alt={alt}
-          width={480}
-          height={360}
+          // Bildernas verkliga mått, så att rätt höjd reserveras innan de laddats
+          width={516}
+          height={516}
           className="rounded"
           style={{ objectFit: 'cover', width: '100%', height: 'auto' }}
-          priority
         />
       </motion.div>
     </div>
@@ -103,7 +100,7 @@ export default function Studio() {
             </p>
             {/* Brödtext */}
             <p className="font-mono text-xs md:text-base leading-normal text-left mb-4">
-              They’re lovely, talented and depenadble people we’ve worked with, learned from, and absolutely trust when it matters.
+              They’re lovely, talented and dependable people we’ve worked with, learned from, and absolutely trust when it matters.
             </p>
             <p className="font-mono text-xs md:text-base leading-normal text-left mb-4">
               Most projects benefit from that network. Sometimes for specialist skills, sometimes just to get things across the line. But mainly because nobody knows everything, and we don’t pretend we do.

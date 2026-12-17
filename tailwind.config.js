@@ -23,6 +23,8 @@ module.exports = {
       },
       fontFamily: {
         jetbrains: ['JetBrains Mono', 'monospace', 'system-ui', 'sans-serif'],
+        // font-mono pekar på samma typsnitt, annars blir det systemets Courier/Menlo
+        mono: ['JetBrains Mono', 'monospace'],
       },
       spacing: {
         // --- SYSTEM TOKENS – THE ONE LIST (2024-07-07) ---
@@ -62,6 +64,13 @@ module.exports = {
       width: {
         'icon-btn': '160px',
         'icon-btn-lg': '220px',
+        // Sidfotens logotyp: mobil, mellanstor skärm, desktop
+        'logo': '320px',
+        'logo-lg': '640px',
+        'logo-xl': '860px',
+      },
+      inset: {
+        'nav': '48px',            // mobilmenyn öppnas direkt under navigationsraden
       },
       minHeight: {
         'footer': '600px',

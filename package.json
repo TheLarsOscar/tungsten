@@ -8,7 +8,6 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@tailwindcss/postcss": "^4.1.10",
     "framer-motion": "^11.0.8",
     "fullpage.js": "^4.0.37",
     "next": "^14.2.3",

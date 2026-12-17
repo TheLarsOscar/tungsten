@@ -68,8 +68,7 @@ function WorkImageParallax({ image, title }: { image: string; title: string }) {
           alt={title}
           width={480}
           height={540}
-          className="rounded w-full object-cover h-hero-img max-w-img md:max-w-none"
-          priority
+          className="rounded w-full object-cover"
         />
       </motion.div>
     </div>
@@ -77,13 +76,6 @@ function WorkImageParallax({ image, title }: { image: string; title: string }) {
 }
 
 export default function Work() {
-  const parallaxRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: parallaxRef,
-    offset: ['start end', 'end start'],
-  });
-  const y = useTransform(scrollYProgress, [0, 1], [0, -500]);
-
   return (
     <section
       id="work"
