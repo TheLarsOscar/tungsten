@@ -2,6 +2,7 @@
 import Image from 'next/image';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useRef } from 'react';
+import LazyVideo from './LazyVideo';
 
 export default function Contact() {
   const parallaxRef = useRef(null);
@@ -19,17 +20,12 @@ export default function Contact() {
   const skylineY = useTransform(skylineScroll, [0, 1], [0, 250]);
 
   return (
-    <section id="contact" className="relative bg-black text-white w-full min-h-contact lg:min-h-[2040px] overflow-hidden font-jetbrains">
+    <section className="relative bg-black text-white w-full lg:min-h-[2040px] overflow-hidden font-jetbrains">
       {/* Background Video */}
-      <video
-        autoPlay
-        loop
-        muted
-        playsInline
+      <LazyVideo
+        src="/background/bg-red-orange.mp4"
         className="absolute inset-0 w-full h-full object-cover z-0"
-      >
-        <source src="/background/bg-red-orange.mp4" type="video/mp4" />
-      </video>
+      />
       <div
         className="absolute left-0 top-0 w-full"
         style={{
@@ -50,11 +46,10 @@ export default function Contact() {
           width={1920}
           height={340}
           className="w-full h-auto"
-          priority
         />
       </motion.div>
       <div className="relative z-10 w-full flex flex-col items-center px-4 sm:px-6">
-        <div className="w-full text-left mt-gap-2xl pl-content-offset studio-title">
+        <div className="w-full text-left mt-gap-2xl pl-content-offset">
           <h2 className="font-jetbrains text-[56px] md:text-[96px] font-thin uppercase leading-none tracking-widest mb-0" style={{ letterSpacing: '0.06em' }}>
             Contact
           </h2>
@@ -156,7 +151,6 @@ export default function Contact() {
             width={320}
             height={495}
             className="w-full h-auto"
-            priority
           />
         </motion.div>
       </div>

@@ -19,8 +19,8 @@ export default function Hero() {
   const timings = [0, 0.5, 1, 1.8, 3, 3.5, 4.0];
 
   return (
-    <section id="home" className="relative w-full min-h-screen overflow-hidden flex items-center justify-center">
-      <video autoPlay loop muted playsInline className="absolute inset-0 w-full h-full object-cover">
+    <section className="relative w-full min-h-screen overflow-hidden flex items-center justify-center">
+      <video autoPlay loop muted playsInline preload="auto" poster="/background/hero-poster.webp" className="absolute inset-0 w-full h-full object-cover">
         <source src="/background/hero-video.mp4" type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/40 to-black/90"></div>

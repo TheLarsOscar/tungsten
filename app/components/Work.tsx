@@ -68,8 +68,7 @@ function WorkImageParallax({ image, title }: { image: string; title: string }) {
           alt={title}
           width={480}
           height={540}
-          className="rounded w-full object-cover h-hero-img max-w-img md:max-w-none"
-          priority
+          className="rounded w-full object-cover"
         />
       </motion.div>
     </div>
@@ -77,22 +76,11 @@ function WorkImageParallax({ image, title }: { image: string; title: string }) {
 }
 
 export default function Work() {
-  const parallaxRef = useRef(null);
-  const { scrollYProgress } = useScroll({
-    target: parallaxRef,
-    offset: ['start end', 'end start'],
-  });
-  const y = useTransform(scrollYProgress, [0, 1], [0, -500]);
-
   return (
     <section
       id="work"
-      className="relative w-full pt-gap-2xl pb-gap-2xl bg-gradient-to-bl from-tungstenOrange to-[#FF5F5F] text-white"
+      className="w-full pt-gap-2xl pb-gap-2xl bg-gradient-to-bl from-tungstenOrange to-[#FF5F5F] text-white"
     >
-      <div
-        className="pointer-events-none absolute inset-0 z-0"
-        style={{ background: "linear-gradient(to top, rgba(20,20,30,0.9) 0%, rgba(20,20,30,0) 100%)" }}
-      />
       <div className="max-w-container mx-auto w-full px-6">
         {/* Rubrik med underline och spacing */}
         <div className="flex flex-col items-start justify-end">
@@ -115,7 +103,7 @@ export default function Work() {
               {/* TEXTBLOCK */}
               <div
                 className={`
-                  flex-1 flex flex-col justify-center relative z-10
+                  flex-1 flex flex-col justify-center
                   ${item.imageOnRight ? "md:items-end md:text-right pr-8" : "md:items-start md:text-left pl-8"}
                   py-[55px] md:py-0
                 `}
@@ -132,7 +120,7 @@ export default function Work() {
                 </p>
               </div>
               {/* IMAGEBLOCK */}
-              <div className="flex-1 flex items-center md:items-stretch relative z-10">
+              <div className="flex-1 flex items-center md:items-stretch">
                 <WorkImageParallax image={item.image} title={item.title} />
               </div>
             </div>
